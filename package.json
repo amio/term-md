@@ -1,0 +1,27 @@
+{
+  "name": "term-md",
+  "version": "1.0.0",
+  "description": "Render Markdown strings for terminal output.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "markdown",
+    "terminal",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "marked": "^18.0.3"
+  }
+}
